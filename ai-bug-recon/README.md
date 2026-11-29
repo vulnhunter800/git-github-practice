@@ -108,3 +108,9 @@ ai-bug-recon/
 6. `git push` — upload the commit to your GitHub repository.
 
 Before staging, inspect the files and ensure you have not added credentials, private keys, or real target data.
+
+## Pull Request Practice
+
+- Created a feature branch
+- Practising Git commits
+- Learning pull requests and merging
